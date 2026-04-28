@@ -1,0 +1,23 @@
+# speech to text and text to speech
+realtimestt==0.3.104
+realtimetts[kokoro,coqui,orpheus]==0.5.5
+
+# ML dependencies (turn detection model, STT backend)
+transformers
+torch
+
+# webserver dependencies
+fastapi
+uvicorn
+
+# configuration
+python-dotenv
+
+# llm providers
+ollama
+openai
+langchain-core>=0.3.0
+langchain-ollama>=0.2.0
+
+
+aiosqlite>=0.19.0
